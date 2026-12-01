@@ -14,6 +14,7 @@ I build bots and backend services that save businesses time: booking and payment
 ## ⭐ Featured projects
 | Project | What it does | Stack |
 |---|---|---|
+| [salon-booking-bot](https://github.com/SuleymanyanArkadi/salon-booking-bot) | Telegram appointment booking with slot holds, reminders and an admin panel; payment is simulated | Python, aiogram, PostgreSQL, Docker |
 | [evm-event-monitor](https://github.com/SuleymanyanArkadi/evm-event-monitor) | Tracks smart-contract events and delivers them via REST API and Telegram alerts; handles chain reorgs and RPC limits | TypeScript, PostgreSQL, Docker |
 | [discord-translator-bot](https://github.com/SuleymanyanArkadi/discord-translator-bot) | Translates a message when you react with a flag, visible only to you; fallback providers and caching | Node.js, SQLite, Docker |
 | [tpy-contracts](https://github.com/SuleymanyanArkadi/tpy-contracts) | Staking and vesting contracts, deployed and verified on Ethereum and Arbitrum | Solidity |
@@ -21,7 +22,7 @@ I build bots and backend services that save businesses time: booking and payment
 ## 🧰 Stack
 **Languages:** TypeScript, JavaScript, Python, Solidity
 **Backend:** Node.js, Fastify, PostgreSQL, SQLite, Docker
-**Bots:** Telegram Bot API (Telegraf, grammY), discord.js
+**Bots:** Telegram Bot API (aiogram, Telegraf, grammY), discord.js
 **Web3:** Hardhat / Foundry, ethers.js / viem, EVM chains
 
 ## 📬 Contact
