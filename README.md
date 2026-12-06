@@ -14,6 +14,7 @@ I build bots and backend services that save businesses time: booking and payment
 ## ⭐ Featured projects
 | Project | What it does | Stack |
 |---|---|---|
+| [wallet-radar](https://github.com/SuleymanyanArkadi/wallet-radar) | Telegram bot that watches EVM wallets and reports transfers and token approvals across five networks; read-only, no keys needed | Python, aiogram, PostgreSQL, Docker |
 | [salon-booking-bot](https://github.com/SuleymanyanArkadi/salon-booking-bot) | Telegram appointment booking with slot holds, reminders and an admin panel; payment is simulated | Python, aiogram, PostgreSQL, Docker |
 | [evm-event-monitor](https://github.com/SuleymanyanArkadi/evm-event-monitor) | Tracks smart-contract events and delivers them via REST API and Telegram alerts; handles chain reorgs and RPC limits | TypeScript, PostgreSQL, Docker |
 | [discord-translator-bot](https://github.com/SuleymanyanArkadi/discord-translator-bot) | Translates a message when you react with a flag, visible only to you; fallback providers and caching | Node.js, SQLite, Docker |
