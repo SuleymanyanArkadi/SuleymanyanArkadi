@@ -14,6 +14,7 @@ I build bots and backend services that save businesses time: booking and payment
 ## ⭐ Featured projects
 | Project | What it does | Stack |
 |---|---|---|
+| [tea-store-agent](https://github.com/SuleymanyanArkadi/tea-store-agent) | AI support agent for online stores: answers from your documents with sources, checks orders, cancels only on a button press, hands off to a human operator in a Telegram group. Measured: 102 of 102 test answers correct, about $0.0003 per answer | Python, FastAPI, PostgreSQL, Claude, Docker |
 | [wallet-radar](https://github.com/SuleymanyanArkadi/wallet-radar) | Telegram bot that watches EVM wallets and reports transfers and token approvals across five networks; read-only, no keys needed | Python, aiogram, PostgreSQL, Docker |
 | [salon-booking-bot](https://github.com/SuleymanyanArkadi/salon-booking-bot) | Telegram appointment booking with slot holds, reminders and an admin panel; payment is simulated | Python, aiogram, PostgreSQL, Docker |
 | [evm-event-monitor](https://github.com/SuleymanyanArkadi/evm-event-monitor) | Tracks smart-contract events and delivers them via REST API and Telegram alerts; handles chain reorgs and RPC limits | TypeScript, PostgreSQL, Docker |
@@ -30,4 +31,4 @@ I build bots and backend services that save businesses time: booking and payment
 - Telegram: [@ArKo_ArKo](https://t.me/ArKo_ArKo)
 - Email: [arkadi.suleymanyan.s@gmail.com](mailto:arkadi.suleymanyan.s@gmail.com)
 
-Open to freelance projects.
+Open to freelance projects. [AI support bot gig on Fiverr](https://www.fiverr.com/arkadi_s/build-an-ai-chatbot-for-telegram-discord-or-slack)
